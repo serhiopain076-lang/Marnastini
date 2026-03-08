@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-canvas text-ink font-body antialiased;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(214, 201, 182, 0.28), transparent 42%),
+    radial-gradient(circle at 80% 0%, rgba(106, 79, 54, 0.14), transparent 38%),
+    linear-gradient(to bottom, #f6f3ee, #f8f5f1);
+}
+
+a {
+  @apply transition-colors;
+}
